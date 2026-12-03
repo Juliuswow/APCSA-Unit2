@@ -1,8 +1,17 @@
 package U2T5;
 public class Main {
   public static void main(String[] args) {
-      for(int i=15;i>=0;i--){
-          System.out.print(i + " ");
-      }
-  }
+String print = "Print Me!";
+
+for(int i = 0; i <= print.length(); i++) {
+  System.out.println(print.substring(i, i + 1));
 }
+
+}
+
+
+    }
+
+      
+  
+
